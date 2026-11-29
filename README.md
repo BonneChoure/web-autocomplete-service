@@ -14,6 +14,14 @@ The built-in dictionary is a merge of the following wordlists:
 
 ### Docker image
 
+Pull the docker image :
+
+```bash
+docker pull ghcr.io/bonnechoure/web-autocomplete-service:1.0.0
+docker run --rm -p 8000:8000 ghcr.io/bonnechoure/web-autocomplete-service:1.0.0
+```
+
+Or build it from source :
 ```bash
 # Clone repo
 git clone https://github.com/BonneChoure/web-autocomplete-service.git
