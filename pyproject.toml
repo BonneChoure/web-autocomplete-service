@@ -1,0 +1,24 @@
+[project]
+name = "web-autocomplete-service"
+version = "1.0.0"
+description = "Small autocomplete web service"
+readme = "README.md"
+authors = [
+    { name = "BonneChoure", email = "nathan.progerard@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.165.0",
+    "httpx2>=2.16.2",
+    "pydantic-settings>=2.16.3",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+web-autocomplete-service = "web_autocomplete_service:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14"]
+build-backend = "uv_build"
